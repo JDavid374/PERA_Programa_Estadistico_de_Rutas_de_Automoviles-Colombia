@@ -1,0 +1,21 @@
+id_tramo;id_origen;id_destino;nombre_corredor;tipo_via;distancia_km;tiempo_estimado_min;fuente_datos;estado_dato;activo
+1;11001;50001;Ruta Nacional 40 - Via al Llano (Bogota - Villavicencio);TRONCAL;112.47;91.5;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+2;50001;11001;Ruta Nacional 40 - Via al Llano (Villavicencio - Bogota);TRONCAL;107.41;96.0;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+3;50001;85001;Ruta Nacional 65 - Marginal de la Selva (Villavicencio - Yopal);TRONCAL;262.05;188.1;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+4;85001;50001;Ruta Nacional 65 - Marginal de la Selva (Yopal - Villavicencio);TRONCAL;262.58;188.8;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+5;11001;15001;Ruta Nacional 45A / 55 - Autopista Norte y BTS (Bogota - Tunja);TRONCAL;149.75;175.5;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+6;15001;11001;Ruta Nacional 55 / 45A - BTS y Autopista Norte (Tunja - Bogota);TRONCAL;150.16;152.3;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+7;15001;85001;Ruta Nacional 55 / 62 / 65 - Transversal del Cusiana (Tunja - Yopal);TRONCAL;215.93;235.8;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+8;85001;15001;Ruta Nacional 65 / 62 / 55 - Transversal del Cusiana (Yopal - Tunja);TRONCAL;217.31;226.2;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+9;20001;100001;Ruta Nacional 80 - Transversal del Cesar (Valledupar - Bosconia);TRONCAL;94.00;66.7;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+10;100001;20001;Ruta Nacional 80 - Transversal del Cesar (Bosconia - Valledupar);TRONCAL;93.66;67.3;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+11;100001;100002;Ruta Nacional 45 - Ruta del Sol Sector 3 (Bosconia - Ye de Cienaga);TRONCAL;137.64;121.2;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+12;100002;100001;Ruta Nacional 45 - Ruta del Sol Sector 3 (Ye de Cienaga - Bosconia);TRONCAL;153.97;159.4;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+13;100002;8001;Ruta Nacional 90 - Troncal del Caribe (Ye de Cienaga - Barranquilla);TRONCAL;69.54;55.1;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+14;8001;100002;Ruta Nacional 90 - Troncal del Caribe (Barranquilla - Ye de Cienaga);TRONCAL;71.20;55.5;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+15;100002;47001;Ruta Nacional 90 - Troncal del Caribe (Ye de Cienaga - Santa Marta);TRONCAL;30.61;22.9;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+16;47001;100002;Ruta Nacional 90 - Troncal del Caribe (Santa Marta - Ye de Cienaga);TRONCAL;29.97;21.5;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+17;8001;13001;Ruta Nacional 90A - Via al Mar (Barranquilla - Cartagena);TRONCAL;133.69;144.4;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+18;13001;8001;Ruta Nacional 90A - Via al Mar (Cartagena - Barranquilla);TRONCAL;132.04;132.1;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+19;8001;13001;Ruta Nacional 90 - La Cordialidad (Barranquilla - Cartagena);TRONCAL;133.79;112.4;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+20;13001;8001;Ruta Nacional 90 - La Cordialidad (Cartagena - Barranquilla);TRONCAL;133.12;112.5;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1

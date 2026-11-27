@@ -1,0 +1,35 @@
+# PERA - Programa Estadistico de Rutas de Automoviles (Colombia)
+# Dependencias fijadas en Etapa 4 - Fase 4B (Python 3.15.0 / Windows x64)
+# Nota: El modo servidor (--api) y el nucleo cliente (ClienteHTTPPython,
+# GrafoVialPERA, ControladorPERA) operan solo con biblioteca estandar Python.
+# Estas dependencias aplican a la interfaz grafica PySide6, Dashboard Matplotlib
+# y Mapa Interactivo Folium/Leaflet (CustomTkinter descartado).
+
+PySide6==6.12.0
+PySide6-Addons==6.12.0
+PySide6-Essentials==6.12.0
+PySide6-Pdf==6.12.0.140
+PySide6-WebEngine==6.12.0.140
+shiboken6==6.12.0
+
+matplotlib==3.11.2
+numpy==2.5.5
+pillow==13.0.0
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.68.0
+kiwisolver==1.5.1
+packaging==26.3
+pyparsing==3.3.3
+python-dateutil==4.0.0
+
+folium==1.0.0
+branca==0.8.2
+jinja2==3.1.6
+MarkupSafe==3.0.4
+requests==2.34.2
+xyzservices==2026.9.1
+urllib3==2.8.0
+certifi==2026.11.20
+charset-normalizer==3.5.2
+idna==3.20

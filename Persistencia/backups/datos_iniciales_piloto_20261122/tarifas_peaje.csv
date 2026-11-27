@@ -1,0 +1,132 @@
+id_tarifa;id_peaje;categoria;valor_cop;fecha_vigencia;fuente
+1;1;I;20800;2026-01-16;Coviandina / Res. 20253040030445 / Noticias RCN
+2;1;II;61400;2026-01-16;Coviandina / Res. 20253040030445 / Noticias RCN
+3;1;III;30900;2026-01-16;Coviandina / Res. 20253040030445 / Noticias RCN
+4;1;IV;81000;2026-01-16;Coviandina / Res. 20253040030445 / Noticias RCN
+5;1;V;91500;2026-01-16;Coviandina / Res. 20253040030445 / Noticias RCN
+6;1;VI;101600;2026-01-16;Coviandina / Res. 20253040030445 / Noticias RCN
+7;1;VII;121800;2026-01-16;Coviandina / Res. 20253040030445 / Noticias RCN
+8;2;I;17800;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+9;2;II;46100;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+10;2;III;34800;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+11;2;IV;68300;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+12;2;V;79400;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+13;2;VI;91500;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+14;2;VII;101600;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+15;3;I;29100;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+16;3;II;57000;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+17;3;III;39100;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+18;3;IV;68300;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+19;3;V;74300;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+20;3;VI;113800;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+21;3;VII;147000;2026-01-16;Coviandina / Noticias RCN / Periodico del Meta
+22;4;I;5800;2026-01-20;Covioriente / ANI
+23;4;II;19200;2026-01-20;Covioriente / ANI
+24;4;III;12300;2026-01-20;Covioriente / ANI
+25;4;IV;19200;2026-01-20;Covioriente / ANI
+26;4;V;27200;2026-01-20;Covioriente / ANI
+27;4;VI;36300;2026-01-20;Covioriente / ANI
+28;4;VII;41100;2026-01-20;Covioriente / ANI
+29;5;I;10400;2026-01-20;Covioriente / ANI
+30;5;II;20700;2026-01-20;Covioriente / ANI
+31;5;III;13300;2026-01-20;Covioriente / ANI
+32;5;IV;20700;2026-01-20;Covioriente / ANI
+33;5;V;29600;2026-01-20;Covioriente / ANI
+34;5;VI;39800;2026-01-20;Covioriente / ANI
+35;5;VII;44600;2026-01-20;Covioriente / ANI
+36;6;I;20300;2026-01-20;Covioriente
+37;6;II;24900;2026-01-20;Covioriente
+38;6;III;32400;2026-01-20;Covioriente
+39;6;IV;40900;2026-01-20;Covioriente
+40;6;V;62700;2026-01-20;Covioriente
+41;6;VI;78400;2026-01-20;Covioriente
+42;6;VII;90900;2026-01-20;Covioriente
+43;7;I;16100;2026-07-01;Accenorte / ANI / Res. 20253040016965
+44;7;II;27800;2026-07-01;Accenorte / ANI / Res. 20253040016965
+45;7;III;18700;2026-07-01;Accenorte / ANI / Res. 20253040016965
+46;7;IV;38100;2026-07-01;Accenorte / ANI / Res. 20253040016965
+47;7;V;55500;2026-07-01;Accenorte / ANI / Res. 20253040016965
+48;7;VI;69900;2026-07-01;Accenorte / ANI / Res. 20253040016965
+49;7;VII;76900;2026-07-01;Accenorte / ANI / Res. 20253040016965
+50;8;I;0;2026-07-01;Accenorte / ANI / Res. 20253040016965
+51;8;II;0;2026-07-01;Accenorte / ANI / Res. 20253040016965
+52;8;III;0;2026-07-01;Accenorte / ANI / Res. 20253040016965
+53;8;IV;0;2026-07-01;Accenorte / ANI / Res. 20253040016965
+54;8;V;55500;2026-07-01;Accenorte / ANI / Res. 20253040016965
+55;8;VI;69900;2026-07-01;Accenorte / ANI / Res. 20253040016965
+56;8;VII;76900;2026-07-01;Accenorte / ANI / Res. 20253040016965
+57;9;I;12400;2026-01-16;ANI / Boyaca 7 Dias
+58;9;II;13700;2026-01-16;ANI / Boyaca 7 Dias
+59;9;III;35400;2026-01-16;ANI / Boyaca 7 Dias
+60;9;IV;43700;2026-01-16;ANI / Boyaca 7 Dias
+61;9;V;51400;2026-01-16;ANI / Boyaca 7 Dias
+62;10;I;12400;2026-01-16;ANI / Boyaca 7 Dias
+63;10;II;13700;2026-01-16;ANI / Boyaca 7 Dias
+64;10;III;35400;2026-01-16;ANI / Boyaca 7 Dias
+65;10;IV;43700;2026-01-16;ANI / Boyaca 7 Dias
+66;10;V;51400;2026-01-16;ANI / Boyaca 7 Dias
+67;11;I;12400;2026-01-16;ANI / Boyaca 7 Dias
+68;11;II;13700;2026-01-16;ANI / Boyaca 7 Dias
+69;11;III;35400;2026-01-16;ANI / Boyaca 7 Dias
+70;11;IV;43700;2026-01-16;ANI / Boyaca 7 Dias
+71;11;V;51400;2026-01-16;ANI / Boyaca 7 Dias
+72;12;I;12500;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+73;12;II;13700;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+74;12;III;29700;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+75;12;IV;38400;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+76;12;V;43700;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+77;13;I;12200;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+78;13;II;13300;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+79;13;III;31100;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+80;13;IV;40700;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+81;13;V;47200;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+82;14;I;13100;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+83;14;II;14300;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+84;14;III;33500;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+85;14;IV;43900;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+86;14;V;50900;2026-01-20;Yuma (Doc. ANI 20265020013581) / ANI
+87;15;I;17300;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+88;15;IIA;20500;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+89;15;IIB;27000;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+90;15;IIC;33600;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+91;15;III;48400;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+92;15;IV;64500;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+93;15;V;72700;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+94;16;I;17300;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+95;16;IIA;20500;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+96;16;IIB;27000;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+97;16;IIC;33600;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+98;16;III;48400;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+99;16;IV;64500;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+100;16;V;72700;2026-01-09;Ruta Magdalena Sierra Mar / El Informador
+101;17;I;0;2026-01-16;Ruta Costera / Res. 20263040017945
+102;17;II;0;2026-01-16;Ruta Costera / Res. 20263040017945
+103;17;III;11100;2026-01-16;Ruta Costera / Res. 20263040017945
+104;17;IV;19500;2026-01-16;Ruta Costera / Res. 20263040017945
+105;17;V;60900;2026-01-16;Ruta Costera / Res. 20263040017945
+106;17;VI;81500;2026-01-16;Ruta Costera / Res. 20263040017945
+107;17;VII;90500;2026-01-16;Ruta Costera / Res. 20263040017945
+108;18;I;20700;2026-01-16;Ruta Costera
+109;18;II;31200;2026-01-16;Ruta Costera
+110;18;III;22700;2026-01-16;Ruta Costera
+111;18;IV;39600;2026-01-16;Ruta Costera
+112;18;V;123200;2026-01-16;Ruta Costera
+113;18;VI;164000;2026-01-16;Ruta Costera
+114;18;VII;182200;2026-01-16;Ruta Costera
+115;19;I;22200;2026-01-16;Ruta Costera / El Universal
+116;19;II;33300;2026-01-16;Ruta Costera / El Universal
+117;19;III;24400;2026-01-16;Ruta Costera / El Universal
+118;19;IV;42200;2026-01-16;Ruta Costera / El Universal
+119;19;V;131700;2026-01-16;Ruta Costera / El Universal
+120;19;VI;175900;2026-01-16;Ruta Costera / El Universal
+121;19;VII;195200;2026-01-16;Ruta Costera / El Universal
+122;20;I;13300;2026-01-10;ANI / El Universal
+123;20;II;14400;2026-01-10;ANI / El Universal
+124;20;III;30700;2026-01-10;ANI / El Universal
+125;20;IV;39500;2026-01-10;ANI / El Universal
+126;20;V;44500;2026-01-10;ANI / El Universal
+127;21;I;12600;2026-01-10;ANI / El Universal
+128;21;II;13900;2026-01-10;ANI / El Universal
+129;21;III;30900;2026-01-10;ANI / El Universal
+130;21;IV;41200;2026-01-10;ANI / El Universal
+131;21;V;47100;2026-01-10;ANI / El Universal

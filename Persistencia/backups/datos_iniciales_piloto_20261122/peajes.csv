@@ -1,0 +1,22 @@
+id_peaje;nombre;departamento;corredor_vial;concesion;latitud;longitud;sentido_cobro;fuente;estado_dato;activo
+1;Boqueron I y II;Cundinamarca;Ruta Nacional 40 - Via al Llano;Coviandina;;;BIDIRECCIONAL;Coviandina / Noticias RCN;PENDIENTE_VALIDACION;1
+2;Naranjal;Cundinamarca;Ruta Nacional 40 - Via al Llano;Coviandina;;;BIDIRECCIONAL;Coviandina / Noticias RCN;PENDIENTE_VALIDACION;1
+3;Pipiral;Meta;Ruta Nacional 40 - Via al Llano;Coviandina;;;BIDIRECCIONAL;Coviandina / Noticias RCN;PENDIENTE_VALIDACION;1
+4;Puente Amarillo;Meta;Ruta Nacional 65 - Marginal de la Selva;Covioriente;;;BIDIRECCIONAL;Covioriente;OFICIAL;1
+5;Veracruz;Meta / Cundinamarca;Ruta Nacional 65 - Marginal de la Selva;Covioriente;;;BIDIRECCIONAL;Covioriente;OFICIAL;1
+6;San Pedro;Casanare;Ruta Nacional 65 - Marginal de la Selva;Covioriente;;;BIDIRECCIONAL;Covioriente;OFICIAL;1
+7;Andes;Cundinamarca;Ruta Nacional 45A - Autopista Norte;Accenorte S.A.S.;;;UNIDIRECCIONAL;Accenorte / ANI;PENDIENTE_VALIDACION;1
+8;Unisabana;Cundinamarca;Ruta Nacional 45A - Autopista Norte;Accenorte S.A.S.;;;UNIDIRECCIONAL;Accenorte / ANI;PENDIENTE_VALIDACION;1
+9;El Roble;Cundinamarca;Ruta Nacional 55 - Briceno-Tunja-Sogamoso;Autovia BTS;;;BIDIRECCIONAL;ANI / Boyaca 7 Dias;PENDIENTE_VALIDACION;1
+10;Albarracin;Boyacá;Ruta Nacional 55 - Briceno-Tunja-Sogamoso;Autovia BTS;;;BIDIRECCIONAL;ANI / Boyaca 7 Dias;PENDIENTE_VALIDACION;1
+11;Tuta;Boyacá;Ruta Nacional 55 - Briceno-Tunja-Sogamoso;Autovia BTS;;;BIDIRECCIONAL;ANI / Boyaca 7 Dias;PENDIENTE_VALIDACION;1
+12;Valencia;Cesar;Ruta Nacional 80 - Valledupar-Bosconia;Yuma Concesionaria S.A.;10.259603;-73.430681;BIDIRECCIONAL;Yuma / ANI / OSM Overpass;PENDIENTE_VALIDACION;1
+13;El Copey;Cesar;Ruta Nacional 45 - Ruta del Sol Sector 3;Yuma Concesionaria S.A.;10.060370;-73.923803;BIDIRECCIONAL;Yuma / ANI / OSM Overpass;PENDIENTE_VALIDACION;1
+14;Tucurinca;Magdalena;Ruta Nacional 45 - Ruta del Sol Sector 3;Yuma Concesionaria S.A.;10.608960;-74.168435;BIDIRECCIONAL;Yuma / ANI / OSM Overpass;PENDIENTE_VALIDACION;1
+15;Tasajera;Magdalena;Ruta Nacional 90 - Troncal del Caribe;Ruta Magdalena Sierra Mar;10.977154;-74.336596;UNIDIRECCIONAL;Ruta Magdalena Sierra Mar / El Informador / OSM Overpass;PENDIENTE_VALIDACION;1
+16;Puente Laureano;Magdalena / Atlántico;Ruta Nacional 90 - Troncal del Caribe;Ruta Magdalena Sierra Mar;10.978739;-74.729677;UNIDIRECCIONAL;Ruta Magdalena Sierra Mar / OSM Overpass;PENDIENTE_VALIDACION;1
+17;Papiros;Atlántico;Ruta Nacional 90A - Via al Mar;Ruta Costera;11.012657;-74.889557;BIDIRECCIONAL;Ruta Costera / OSM Overpass;PENDIENTE_VALIDACION;1
+18;Puerto Colombia;Atlántico;Ruta Nacional 90A - Via al Mar;Ruta Costera;10.967527;-74.956064;BIDIRECCIONAL;Ruta Costera / OSM Overpass;PENDIENTE_VALIDACION;1
+19;Marahuaco;Bolívar;Ruta Nacional 90A - Via al Mar;Ruta Costera;10.574517;-75.450568;BIDIRECCIONAL;Ruta Costera / El Universal / OSM Overpass;PENDIENTE_VALIDACION;1
+20;Galapa (La Cordialidad);Atlántico;Ruta Nacional 90 - La Cordialidad;Autopistas del Caribe S.A.S.;10.836836;-74.902518;BIDIRECCIONAL;ANI / El Universal / OSM Overpass;PENDIENTE_VALIDACION;1
+21;Bayunca;Bolívar;Ruta Nacional 90 - La Cordialidad;Autopistas del Caribe S.A.S.;10.546974;-75.365145;BIDIRECCIONAL;ANI / El Universal / OSM Overpass;PENDIENTE_VALIDACION;1

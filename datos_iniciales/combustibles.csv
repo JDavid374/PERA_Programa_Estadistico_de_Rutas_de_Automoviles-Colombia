@@ -1,0 +1,3 @@
+id_combustible;nombre;precio_cop_litro;unidad_origen;fecha_actualizacion;fuente;estado_dato
+1;Gasolina Corriente;4196.64;GALON_US;2026-11-01;CREG / MinMinas (PVP 13 ciudades - 15886 COP/gal US);OFICIAL
+2;ACPM / Diesel;2990.43;GALON_US;2026-11-01;CREG / MinMinas (PVP 13 ciudades - 11320 COP/gal US);OFICIAL

@@ -1,0 +1,100 @@
+id_peaje;nombre;departamento;corredor_vial;concesion;latitud;longitud;sentido_cobro;fuente;estado_dato;activo
+1;Boqueron I y II;Cundinamarca;Ruta Nacional 40 - Via al Llano;Coviandina;4.45421;-74.05018;BIDIRECCIONAL;Coviandina / Noticias RCN;PENDIENTE_VALIDACION;1
+2;Naranjal;Cundinamarca;Ruta Nacional 40 - Via al Llano;Coviandina;4.27992;-73.83497;BIDIRECCIONAL;Coviandina / Noticias RCN;PENDIENTE_VALIDACION;1
+3;Pipiral;Meta;Ruta Nacional 40 - Via al Llano;Coviandina;4.200644;-73.723041;BIDIRECCIONAL;Coviandina / Noticias RCN;PENDIENTE_VALIDACION;1
+4;Puente Amarillo;Meta;Ruta Nacional 65 - Marginal de la Selva;Covioriente;4.194275;-73.595581;BIDIRECCIONAL;Covioriente;OFICIAL;1
+5;Veracruz;Meta / Cundinamarca;Ruta Nacional 65 - Marginal de la Selva;Covioriente;4.261699;-73.445106;BIDIRECCIONAL;Covioriente;OFICIAL;1
+6;San Pedro;Casanare;Ruta Nacional 65 - Marginal de la Selva;Covioriente;4.67856;-72.94379;BIDIRECCIONAL;Covioriente;OFICIAL;1
+7;Andes;Cundinamarca;Ruta Nacional 45A - Autopista Norte;Accenorte S.A.S.;4.82997;-74.03279;UNIDIRECCIONAL;Accenorte / ANI;PENDIENTE_VALIDACION;1
+8;Unisabana;Cundinamarca;Ruta Nacional 45A - Autopista Norte;Accenorte S.A.S.;4.85537;-74.03148;UNIDIRECCIONAL;Accenorte / ANI;PENDIENTE_VALIDACION;1
+9;El Roble;Cundinamarca;Ruta Nacional 55 - Briceno-Tunja-Sogamoso;Autovia BTS;5.03136;-73.83995;BIDIRECCIONAL;ANI / Boyaca 7 Dias;PENDIENTE_VALIDACION;1
+10;Albarracin;Boyacá;Ruta Nacional 55 - Briceno-Tunja-Sogamoso;Autovia BTS;5.29046;-73.58341;BIDIRECCIONAL;ANI / Boyaca 7 Dias;PENDIENTE_VALIDACION;1
+11;Tuta;Boyacá;Ruta Nacional 55 - Briceno-Tunja-Sogamoso;Autovia BTS;5.65680;-73.27836;BIDIRECCIONAL;ANI / Boyaca 7 Dias;PENDIENTE_VALIDACION;1
+12;Valencia;Cesar;Ruta Nacional 80 - Valledupar-Bosconia;Yuma Concesionaria S.A.;10.259603;-73.430681;BIDIRECCIONAL;Yuma / ANI / OSM Overpass;PENDIENTE_VALIDACION;1
+13;El Copey;Cesar;Ruta Nacional 45 - Ruta del Sol Sector 3;Yuma Concesionaria S.A.;10.060370;-73.923803;BIDIRECCIONAL;Yuma / ANI / OSM Overpass;PENDIENTE_VALIDACION;1
+14;Tucurinca;Magdalena;Ruta Nacional 45 - Ruta del Sol Sector 3;Yuma Concesionaria S.A.;10.608960;-74.168435;BIDIRECCIONAL;Yuma / ANI / OSM Overpass;PENDIENTE_VALIDACION;1
+15;Tasajera;Magdalena;Ruta Nacional 90 - Troncal del Caribe;Ruta Magdalena Sierra Mar;10.977154;-74.336596;UNIDIRECCIONAL;Ruta Magdalena Sierra Mar / El Informador / OSM Overpass;PENDIENTE_VALIDACION;1
+16;Puente Laureano;Magdalena / Atlántico;Ruta Nacional 90 - Troncal del Caribe;Ruta Magdalena Sierra Mar;10.978739;-74.729677;UNIDIRECCIONAL;Ruta Magdalena Sierra Mar / OSM Overpass;PENDIENTE_VALIDACION;1
+17;Papiros;Atlántico;Ruta Nacional 90A - Via al Mar;Ruta Costera;11.012657;-74.889557;BIDIRECCIONAL;Ruta Costera / OSM Overpass;PENDIENTE_VALIDACION;1
+18;Puerto Colombia;Atlántico;Ruta Nacional 90A - Via al Mar;Ruta Costera;10.967527;-74.956064;BIDIRECCIONAL;Ruta Costera / OSM Overpass;PENDIENTE_VALIDACION;1
+19;Marahuaco;Bolívar;Ruta Nacional 90A - Via al Mar;Ruta Costera;10.574517;-75.450568;BIDIRECCIONAL;Ruta Costera / El Universal / OSM Overpass;PENDIENTE_VALIDACION;1
+20;Galapa (La Cordialidad);Atlántico;Ruta Nacional 90 - La Cordialidad;Autopistas del Caribe S.A.S.;10.836836;-74.902518;BIDIRECCIONAL;ANI / El Universal / OSM Overpass;PENDIENTE_VALIDACION;1
+21;Bayunca;Bolívar;Ruta Nacional 90 - La Cordialidad;Autopistas del Caribe S.A.S.;10.546974;-75.365145;BIDIRECCIONAL;ANI / El Universal / OSM Overpass;PENDIENTE_VALIDACION;1
+22;El Dificil;Magdalena;RN 80 - Transversal de los Contenedores;Yuma Concesionaria S.A.;9.824693;-74.284950;BIDIRECCIONAL;Yuma / Espejo ANI / El Heraldo;PENDIENTE_VALIDACION;1
+23;Puente Plato;Magdalena;RN 80 - Transversal de los Contenedores;Yuma Concesionaria S.A.;9.791390;-74.809037;BIDIRECCIONAL;Yuma / Espejo ANI / Waze;PENDIENTE_VALIDACION;1
+24;La Loma;Cesar;RN 45 - Ruta del Sol Sector 3;Yuma Concesionaria S.A.;9.637981;-73.639363;BIDIRECCIONAL;Yuma / Espejo ANI;PENDIENTE_VALIDACION;1
+25;Pailitas;Cesar;RN 45 - Troncal del Magdalena 2;Autopista Rio Grande (TM2);8.852959;-73.669794;BIDIRECCIONAL;"Fullcarro (auditoria 2026; discrepancia El Heraldo)";PENDIENTE_VALIDACION;1
+26;Morrison;Cesar;RN 45 - Troncal del Magdalena 2;Autopista Rio Grande (TM2);8.092589;-73.559472;BIDIRECCIONAL;"Fullcarro (auditoria 2026; discrepancia El Heraldo)";PENDIENTE_VALIDACION;1
+27;La Gomez;Santander;RN 45 - Troncal del Magdalena 2;Autopista Rio Grande (TM2);7.397411;-73.546541;BIDIRECCIONAL;Resander / Colombia.com;PENDIENTE_VALIDACION;1
+28;La Lizama;Santander;RN 66 - Ruta del Cacao;Ruta del Cacao;7.083775;-73.716624;BIDIRECCIONAL;Resander / Ruta del Cacao;PENDIENTE_VALIDACION;1
+29;Aguas Negras;Santander;RN 45 - Troncal del Magdalena 1;Autopista Magdalena Medio (TM1);6.645461;-73.952435;BIDIRECCIONAL;Resander / Colombia.com;PENDIENTE_VALIDACION;1
+30;Zambito;Santander;RN 45 - Troncal del Magdalena 1;Autopista Magdalena Medio (TM1);6.294932;-74.456431;BIDIRECCIONAL;Resander / Colombia.com;PENDIENTE_VALIDACION;1
+31;Brisas;Cundinamarca;RN 45 - Alto Magdalena (Puerto Salgar - Honda);Concesion Alto Magdalena;5.457199;-74.638963;BIDIRECCIONAL;Espejo ANI;PENDIENTE_VALIDACION;1
+32;Bicentenario;Cundinamarca;RN 50 - Honda - Villeta - Bogota;INVIAS;5.20305;-74.68457;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+33;Caiquero;Cundinamarca;RN 50 - Honda - Villeta - Bogota;Sabana de Occidente;5.06538;-74.41437;BIDIRECCIONAL;Fullcarro / Exotic Rent a Car;PENDIENTE_VALIDACION;1
+34;Siberia;Cundinamarca;RN 50 - Honda - Villeta - Bogota;Sabana de Occidente;4.78046;-74.18497;BIDIRECCIONAL;Fullcarro / Exotic Rent a Car;PENDIENTE_VALIDACION;1
+35;Puerto Berrio;Antioquia;RN 62 - Autopista Rio Magdalena;Autopista Rio Magdalena;6.49667;-74.50134;BIDIRECCIONAL;Comunidad Waze Toll (2026-01-20);PENDIENTE_VALIDACION;1
+36;Cisneros;Antioquia;RN 62 - Vias del Nus;Vias del Nus;6.536145;-75.075736;BIDIRECCIONAL;Espejo ANI / Infobae / Waze;PENDIENTE_VALIDACION;1
+37;Trapiche;Antioquia;RN 25 / RN 62 - Acceso Norte Medellin;Vias del Nus;6.399729;-75.432075;BIDIRECCIONAL;Vias del Nus (pendiente tarifa 2026 y bifurcacion Barbosa);PENDIENTE_VALIDACION;1
+38;El Koran;Cundinamarca;RN 60 - Autopista Medellin - Bogota;INVIAS;5.49701;-74.61337;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+39;Puerto Triunfo;Antioquia;RN 60 - Autopista Medellin - Bogota;INVIAS;5.872672;-74.611227;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+40;Cocorna;Antioquia;RN 60 - Autopista Medellin - Bogota;INVIAS;6.124731;-75.242333;BIDIRECCIONAL;Exotic Rent a Car / INVIAS Res. 0062/2026 (confirmacion nominal pendiente II-VI);PENDIENTE_VALIDACION;1
+41;Copacabana (Guarne);Antioquia;RN 60 - Autopista Medellin - Bogota;Devimed;6.328281;-75.514396;BIDIRECCIONAL;Exotic Rent a Car / Waze (2026-01-01);PENDIENTE_VALIDACION;1
+42;Aburra (Tunel de Occidente);Antioquia;RN 62 - Autopistas al Mar 1;Devimar;6.293288;-75.650210;BIDIRECCIONAL;Infobae / Waze (2026-02-09);PENDIENTE_VALIDACION;1
+43;Fuemia;Antioquia;RN 62 - Autopistas al Mar 2;Autopistas Uraba;6.950311;-76.243619;BIDIRECCIONAL;Infobae / Flypass / Waze (2026-01-16);PENDIENTE_VALIDACION;1
+44;Mutata;Antioquia;RN 62 - Autopistas al Mar 2;Autopistas Uraba;7.222215;-76.432508;BIDIRECCIONAL;Comunidad Waze Toll (2026-01-16);PENDIENTE_VALIDACION;1
+45;Turbaco;Bolivar;RN 25 / RN 90 - Troncal de Occidente;Autopistas del Caribe S.A.S.;10.35692;-75.44350;BIDIRECCIONAL;El Universal / Espejo ANI (nota suspension Cat. I-II ene. 2026);PENDIENTE_VALIDACION;1
+46;Gambote;Bolivar;RN 25 / RN 90 - Troncal de Occidente;Autopistas del Caribe S.A.S.;10.13617;-75.26422;BIDIRECCIONAL;El Universal / Espejo ANI;PENDIENTE_VALIDACION;1
+47;El Carmen;Bolivar;RN 25 - Troncal de Occidente;Concesionaria Vial Montes de Maria;9.682175;-75.124683;BIDIRECCIONAL;Comunidad Waze Toll (2026-01-18);PENDIENTE_VALIDACION;1
+48;La Esperanza;Sucre;RN 25 - Troncal de Occidente;INVIAS / Cordoba-Sucre;9.43079;-75.43580;BIDIRECCIONAL;El Heraldo (2026-01-16);PENDIENTE_VALIDACION;1
+49;Los Manguitos;Cordoba;RN 25 - Troncal de Occidente (Buenavista - Planeta Rica);Ruta al Mar;8.303537;-75.530932;BIDIRECCIONAL;Ruta al Mar (pendiente tarifa 2026);PENDIENTE_VALIDACION;1
+50;La Apartada;Cordoba;RN 25 - Troncal de Occidente;Ruta al Mar;8.031360;-75.300450;BIDIRECCIONAL;"Waze Toll (2026-01-16; discrepancia El Heraldo)";PENDIENTE_VALIDACION;1
+51;Taraza;Antioquia;RN 25 - Troncal de Occidente;INVIAS;7.589292;-75.393399;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+52;Los Llanos;Antioquia;RN 25 - Troncal de Occidente;INVIAS;6.830754;-75.467635;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+53;Pandequeso;Antioquia;RN 25 - Troncal de Occidente;Concesionaria / ANI;6.528150;-75.394864;BIDIRECCIONAL;Pendiente tarifa 2026;PENDIENTE_VALIDACION;1
+54;Los Curos;Santander;RN 45A - Troncal Central;INVIAS;6.825628;-72.999849;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+55;Curiti;Santander;RN 45A - Troncal Central;INVIAS;6.617656;-73.080263;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+56;Oiba;Santander;RN 45A - Troncal Central;INVIAS;6.17828;-73.33325;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+57;El Picacho;Santander;RN 66 - Bucaramanga - Pamplona;INVIAS;7.108163;-72.968443;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+58;Los Acacios;Norte de Santander;RN 55 - Pamplona - Cucuta;Union Vial Rio Pamplonita;7.721330;-72.571485;BIDIRECCIONAL;Espejo ANI;PENDIENTE_VALIDACION;1
+59;Pamplonita;Norte de Santander;RN 55 - Pamplona - Cucuta;Union Vial Rio Pamplonita;7.42139;-72.61889;BIDIRECCIONAL;Pendiente tarifa 2026;PENDIENTE_VALIDACION;1
+60;Neguanje;Magdalena;RN 90 - Troncal del Caribe;Concesion Santa Marta - Paraguachon;11.252817;-74.109781;BIDIRECCIONAL;Comunidad Waze Toll (2026-01-20);PENDIENTE_VALIDACION;1
+61;El Ebanal;La Guajira;RN 90 - Troncal del Caribe;Concesion Santa Marta - Paraguachon;11.276123;-73.122105;BIDIRECCIONAL;Pendiente tarifa 2026;PENDIENTE_VALIDACION;1
+62;Chusaca;Cundinamarca;RN 40 - Bogota - Girardot;Via Sumapaz;4.53756;-74.27189;BIDIRECCIONAL;Via Sumapaz (portal oficial);PENDIENTE_VALIDACION;1
+63;Chinauta;Cundinamarca;RN 40 - Bogota - Girardot;Via Sumapaz;4.26927;-74.50006;BIDIRECCIONAL;Via Sumapaz (portal oficial);PENDIENTE_VALIDACION;1
+64;Chicoral;Tolima;RN 40 - Girardot - Ibague;APP GICA;4.24546;-74.88044;BIDIRECCIONAL;APP GICA (portal oficial nov. 2026);PENDIENTE_VALIDACION;1
+65;Gualanday;Tolima;RN 40 - Girardot - Ibague;APP GICA;4.30047;-75.04993;BIDIRECCIONAL;APP GICA (portal oficial nov. 2026);PENDIENTE_VALIDACION;1
+66;Cocora;Tolima;RN 40 - Ibague - Armenia;APP GICA;4.40566;-75.28547;BIDIRECCIONAL;APP GICA (portal oficial nov. 2026);PENDIENTE_VALIDACION;1
+67;Circasia;Quindio;RN 29 - Autopistas del Cafe;Autopistas del Cafe;4.69829;-75.60618;BIDIRECCIONAL;Autopistas del Cafe (portal oficial 2026);PENDIENTE_VALIDACION;1
+68;Tarapaca 1;Caldas;RN 29 - Autopistas del Cafe (Chinchina - calzada alterna);Autopistas del Cafe;4.939816;-75.614234;BIDIRECCIONAL;Autopistas del Cafe (portal oficial 2026);PENDIENTE_VALIDACION;1
+69;Tarapaca 2;Risaralda;RN 29 - Autopistas del Cafe (Santa Rosa de Cabal);Autopistas del Cafe;4.950547;-75.617130;BIDIRECCIONAL;Autopistas del Cafe (portal oficial 2026);PENDIENTE_VALIDACION;1
+70;Pavas;Caldas;RN 29 - Autopistas del Cafe (Chinchina - Manizales);Autopistas del Cafe;5.027214;-75.586488;BIDIRECCIONAL;Autopistas del Cafe (portal oficial 2026);PENDIENTE_VALIDACION;1
+71;Corozal;Valle del Cauca;RN 40 - Armenia - La Paila;Autopistas del Cafe;4.40844;-75.89934;BIDIRECCIONAL;Autopistas del Cafe (portal oficial 2026);PENDIENTE_VALIDACION;1
+72;Amaga;Antioquia;RN 25 - Pacifico 1 (Medellin - Bolombolo - La Pintada);Covipacifico (Pacifico 1);6.047540;-75.659295;BIDIRECCIONAL;Comunidad Waze Toll (2026-07-16);PENDIENTE_VALIDACION;1
+73;Primavera;Antioquia;RN 25 - Via antigua Santa Barbara (alterna a Pacifico 1);Concesion La Pintada;5.968976;-75.593024;BIDIRECCIONAL;Concesion La Pintada (Res. 20253040031235 + IPC);PENDIENTE_VALIDACION;1
+74;La Pintada;Antioquia;RN 25 - Pacifico 2 (Medellin - La Pintada);Concesion La Pintada;5.812435;-75.678427;BIDIRECCIONAL;Concesion La Pintada (portal oficial 2026);PENDIENTE_VALIDACION;1
+75;Supia;Caldas;RN 25 - Pacifico 3;Concesion Pacifico Tres;5.399670;-75.574501;BIDIRECCIONAL;Pacifico 3 (pendiente tarifa 2026 y bifurcacion Irra);PENDIENTE_VALIDACION;1
+76;Irra;Caldas;RN 25 - Pacifico 3;Concesion Pacifico Tres;5.262738;-75.658125;BIDIRECCIONAL;Pacifico 3 (pendiente tarifa 2026 y bifurcacion Irra);PENDIENTE_VALIDACION;1
+77;Acapulco;Risaralda;RN 25 - Pacifico 3 (Irra - Pereira);Concesion Pacifico Tres;4.999175;-75.858423;BIDIRECCIONAL;La Veintitres (vigente 2026-01-16);PENDIENTE_VALIDACION;1
+78;Cerritos II;Risaralda;RN 25 - Troncal de Occidente (Pereira - Cartago);INVIAS;4.79342;-75.85993;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+79;La Uribe;Valle del Cauca;RN 25 - Troncal de Occidente (Cartago - La Paila);Concesionaria / ANI;4.25228;-76.11759;BIDIRECCIONAL;Pendiente tarifa 2026;PENDIENTE_VALIDACION;1
+80;Betania;Valle del Cauca;RN 25 - Troncal de Occidente (La Paila - Buga);Concesionaria / ANI;3.97219;-76.25344;BIDIRECCIONAL;Pendiente tarifa 2026 y bifurcacion La Paila;PENDIENTE_VALIDACION;1
+81;El Cerrito;Valle del Cauca;RN 25 - Malla Vial del Valle (Buga - Palmira);Rutas del Valle;3.713284;-76.318845;BIDIRECCIONAL;Rutas del Valle (PDF oficial 2026-01-16);OFICIAL;1
+82;Estambul;Valle del Cauca;RN 25 - Malla Vial del Valle (Recta Cali - Palmira);Rutas del Valle;3.500924;-76.442479;UNIDIRECCIONAL;"Rutas del Valle (PDF oficial; cobra sentido Cali->Palmira/Buga)";OFICIAL;1
+83;Loboguerrero;Valle del Cauca;RN 40 - Cali - Buenaventura;Camino del Pacifico;3.762988;-76.665547;BIDIRECCIONAL;Espejo ANI;PENDIENTE_VALIDACION;1
+84;Villa Rica;Cauca;RN 25 - Panamericana (Cali - Santander de Quilichao);Rutas del Valle;3.15141;-76.45973;BIDIRECCIONAL;Rutas del Valle (PDF oficial 2026-01-16);OFICIAL;1
+85;Tunia;Cauca;RN 25 - Panamericana (Santander de Quilichao - Popayan);Nuevo Cauca / ANI;2.70166;-76.53678;BIDIRECCIONAL;Pendiente tarifa 2026;PENDIENTE_VALIDACION;1
+86;El Bordo;Cauca;RN 25 - Panamericana Sur (Popayan - Mojarras);INVIAS;2.18895;-76.85120;BIDIRECCIONAL;INVIAS Res. 0062/2026 (nota contingencia atentado 2026-10-31);OFICIAL;1
+87;Cano;Narino;RN 25 - Panamericana Sur (Mojarras - Pasto);INVIAS;1.42554;-77.28443;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+88;El Placer;Narino;RN 25 - Rumichaca - Pasto;Concesionaria Vial Union del Sur;1.087073;-77.409329;BIDIRECCIONAL;Union del Sur (Res. 20253040025055);OFICIAL;1
+89;Los Cauchos;Huila;RN 45 - Ruta al Sur (Neiva - Altamira);Ruta al Sur;2.785838;-75.301110;BIDIRECCIONAL;Espejo ANI (pendiente bifurcacion Altamira);PENDIENTE_VALIDACION;1
+90;Altamira;Huila;RN 45 - Ruta al Sur (Neiva - Altamira);Ruta al Sur;2.143032;-75.700156;BIDIRECCIONAL;Espejo ANI (pendiente bifurcacion Altamira);PENDIENTE_VALIDACION;1
+91;Flandes;Tolima;RN 45 - Troncal del Magdalena Sur;Autovia Neiva - Girardot;4.192198;-74.861093;BIDIRECCIONAL;Pendiente tarifa 2026;PENDIENTE_VALIDACION;1
+92;El Pata;Huila;RN 45 - Troncal del Magdalena Sur;Autovia Neiva - Girardot;3.393823;-75.203705;BIDIRECCIONAL;Pendiente tarifa 2026;PENDIENTE_VALIDACION;1
+93;Neiva;Huila;RN 45 - Troncal del Magdalena Sur;Autovia Neiva - Girardot;2.977710;-75.307187;BIDIRECCIONAL;Pendiente tarifa 2026 (contingencia atentado nov. 2026);PENDIENTE_VALIDACION;1
+94;Ocoa;Meta;RN 65 - Malla Vial del Meta (Villavicencio - Granada);Concesionaria Vial de los Llanos;4.026359;-73.774641;BIDIRECCIONAL;Pendiente tarifa 2026;PENDIENTE_VALIDACION;1
+95;Iraca;Meta;RN 65 - Malla Vial del Meta (Villavicencio - Granada);Concesionaria Vial de los Llanos;3.633053;-73.705483;BIDIRECCIONAL;Pendiente tarifa 2026;PENDIENTE_VALIDACION;1
+96;San Diego;Cesar;RN 49 - San Roque - La Paz;INVIAS;10.121836;-73.238650;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+97;Rincon Hondo;Cesar;RN 49 - San Roque - La Paz (Chiriguana);INVIAS;9.431640;-73.472356;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1
+98;Platanal;Cesar;RN 70 - Aguaclara - Rio de Oro;INVIAS (tarifa 2026 por confirmar);8.231200;-73.498590;BIDIRECCIONAL;OpenStreetMap (node 12922445040) / INVIAS Res. 22/2025;PENDIENTE_VALIDACION;1
+99;San Juan;La Guajira;RN 88 - Valledupar - Riohacha;INVIAS;10.800102;-72.975462;BIDIRECCIONAL;INVIAS Res. 0062/2026 (via Infobae / CiudadRegion);OFICIAL;1

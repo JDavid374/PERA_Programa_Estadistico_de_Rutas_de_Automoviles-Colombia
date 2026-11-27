@@ -1,0 +1,5 @@
+id_perfil;nombre;id_combustible;rendimiento_km_l;categoria_peaje_sugerida;fuente_rendimiento;activo
+1;Automovil promedio de gasolina;1;13.5;LIVIANO_2E;ESTIMACION_TECNICA - EPA/ICCT autopista (12-15 km/L);1
+2;Camioneta/SUV de gasolina;1;10.0;LIVIANO_2E;ESTIMACION_TECNICA - EPA/ICCT autopista (8-12 km/L);1
+3;Bus intermunicipal diesel (2 ejes);2;5.0;BUS_2E;ESTIMACION_TECNICA - Referencia tecnica autopista (~5 km/L);1
+4;Camion de carga diesel;2;4.5;SELECCION_OBLIGATORIA;ESTIMACION_TECNICA - Rango tecnico (4-6 km/L) y marco SICE-TAC;1

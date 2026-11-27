@@ -1,0 +1,149 @@
+id_tramo;id_origen;id_destino;nombre_corredor;tipo_via;distancia_km;tiempo_estimado_min;fuente_datos;estado_dato;activo
+1;11001;50001;Ruta Nacional 40 - Via al Llano (Bogota - Villavicencio);TRONCAL;112.47;91.5;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+2;50001;11001;Ruta Nacional 40 - Via al Llano (Villavicencio - Bogota);TRONCAL;107.41;96.0;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+3;50001;85001;Ruta Nacional 65 - Marginal de la Selva (Villavicencio - Yopal);TRONCAL;262.05;188.1;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+4;85001;50001;Ruta Nacional 65 - Marginal de la Selva (Yopal - Villavicencio);TRONCAL;262.58;188.8;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+5;11001;15001;Ruta Nacional 45A / 55 - Autopista Norte y BTS (Bogota - Tunja);TRONCAL;149.75;175.5;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+6;15001;11001;Ruta Nacional 55 / 45A - BTS y Autopista Norte (Tunja - Bogota);TRONCAL;150.16;152.3;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+7;15001;85001;Ruta Nacional 55 / 62 / 65 - Transversal del Cusiana (Tunja - Yopal);TRONCAL;215.93;235.8;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+8;85001;15001;Ruta Nacional 65 / 62 / 55 - Transversal del Cusiana (Yopal - Tunja);TRONCAL;217.31;226.2;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+9;20001;100001;Ruta Nacional 80 - Transversal del Cesar (Valledupar - Bosconia);TRONCAL;94.00;66.7;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+10;100001;20001;Ruta Nacional 80 - Transversal del Cesar (Bosconia - Valledupar);TRONCAL;93.66;67.3;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+11;100001;100002;Ruta Nacional 45 - Ruta del Sol Sector 3 (Bosconia - Ye de Cienaga);TRONCAL;137.64;121.2;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+12;100002;100001;Ruta Nacional 45 - Ruta del Sol Sector 3 (Ye de Cienaga - Bosconia);TRONCAL;153.97;159.4;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+13;100002;8001;Ruta Nacional 90 - Troncal del Caribe (Ye de Cienaga - Barranquilla);TRONCAL;69.54;55.1;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+14;8001;100002;Ruta Nacional 90 - Troncal del Caribe (Barranquilla - Ye de Cienaga);TRONCAL;71.20;55.5;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+15;100002;47001;Ruta Nacional 90 - Troncal del Caribe (Ye de Cienaga - Santa Marta);TRONCAL;30.61;22.9;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+16;47001;100002;Ruta Nacional 90 - Troncal del Caribe (Santa Marta - Ye de Cienaga);TRONCAL;29.97;21.5;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+17;8001;13001;Ruta Nacional 90A - Via al Mar (Barranquilla - Cartagena);TRONCAL;133.69;144.4;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+18;13001;8001;Ruta Nacional 90A - Via al Mar (Cartagena - Barranquilla);TRONCAL;132.04;132.1;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+19;8001;13001;Ruta Nacional 90 - La Cordialidad (Barranquilla - Cartagena);TRONCAL;133.79;112.4;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+20;13001;8001;Ruta Nacional 90 - La Cordialidad (Cartagena - Barranquilla);TRONCAL;133.12;112.5;OpenStreetMap / OSRM (ODbL, 2026-11-22);CARTOGRAFICO_OSM;1
+21;20001;44001;RN 88 - Valledupar - San Juan - Riohacha;TRONCAL;158.00;180.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+22;44001;20001;RN 88 - Valledupar - San Juan - Riohacha;TRONCAL;158.00;180.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+23;47001;44001;RN 90 - Troncal del Caribe (Santa Marta - Riohacha via Palomino);TRONCAL;171.40;146.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+24;44001;47001;RN 90 - Troncal del Caribe (Santa Marta - Riohacha via Palomino);TRONCAL;171.10;146.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+25;100001;47555;RN 80 - Transversal de los Contenedores (Bosconia - Plato);TRONCAL;110.50;95.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+26;47555;100001;RN 80 - Transversal de los Contenedores (Bosconia - Plato);TRONCAL;111.00;95.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+27;47555;13244;RN 80 - Transversal de los Contenedores (Plato - El Carmen de Bolivar);TRONCAL;45.80;40.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+28;13244;47555;RN 80 - Transversal de los Contenedores (Plato - El Carmen de Bolivar);TRONCAL;45.80;40.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+29;13001;13244;RN 25 / RN 90 - Troncal de Occidente (Cartagena - El Carmen de Bolivar);TRONCAL;115.60;107.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+30;13244;13001;RN 25 / RN 90 - Troncal de Occidente (Cartagena - El Carmen de Bolivar);TRONCAL;115.90;108.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+31;13244;70001;RN 25 - Troncal de Occidente (El Carmen de Bolivar - Sincelejo);TRONCAL;68.20;63.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+32;70001;13244;RN 25 - Troncal de Occidente (El Carmen de Bolivar - Sincelejo);TRONCAL;68.60;64.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+33;70001;23001;RN 25 / RN 21 - Corredor Sincelejo - Monteria (via La Ye);TRONCAL;107.00;97.0;Rome2Rio (consulta corregida 2026-11-22);ESTIMACION_TECNICA;1
+34;23001;70001;RN 25 / RN 21 - Corredor Sincelejo - Monteria (via La Ye);TRONCAL;107.90;98.0;Rome2Rio (consulta corregida 2026-11-22);ESTIMACION_TECNICA;1
+35;70001;23555;RN 25 - Troncal de Occidente (Sincelejo - Planeta Rica via La Ye);TRONCAL;119.40;103.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+36;23555;70001;RN 25 - Troncal de Occidente (Sincelejo - Planeta Rica via La Ye);TRONCAL;119.10;104.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+37;23001;23555;RN 23 - Corredor Monteria - Planeta Rica;TRONCAL;53.30;46.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+38;23555;23001;RN 23 - Corredor Monteria - Planeta Rica;TRONCAL;53.40;47.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+39;23555;5154;RN 25 - Troncal de Occidente (Planeta Rica - Caucasia);TRONCAL;68.20;60.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+40;5154;23555;RN 25 - Troncal de Occidente (Planeta Rica - Caucasia);TRONCAL;68.10;59.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+41;5154;5887;RN 25 - Troncal de Occidente (Caucasia - Yarumal);TRONCAL;161.90;161.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+42;5887;5154;RN 25 - Troncal de Occidente (Caucasia - Yarumal);TRONCAL;161.90;147.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+43;5887;5001;RN 25 - Troncal de Occidente (Yarumal - Medellin);TRONCAL;121.10;107.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+44;5001;5887;RN 25 - Troncal de Occidente (Yarumal - Medellin);TRONCAL;117.00;116.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+45;5001;5837;RN 62 - Autopistas al Mar 1 y 2 (Medellin - Turbo);TRONCAL;319.90;283.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+46;5837;5001;RN 62 - Autopistas al Mar 1 y 2 (Medellin - Turbo);TRONCAL;318.80;281.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+47;100001;20011;RN 45 - Ruta del Sol Sector 3 y 2 (Bosconia - Aguachica);TRONCAL;212.10;183.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+48;20011;100001;RN 45 - Ruta del Sol Sector 3 y 2 (Bosconia - Aguachica);TRONCAL;212.50;183.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+49;20001;20011;RN 49 / RN 45 - Corredor Valle del Cesar directo (sustituido por T145-T148);TRONCAL;277.70;259.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;0
+50;20011;20001;RN 49 / RN 45 - Corredor Valle del Cesar directo (sustituido por T145-T148);TRONCAL;277.70;259.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;0
+51;20011;20710;RN 45 - Troncal del Magdalena 2 (Aguachica - San Alberto);TRONCAL;68.50;60.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+52;20710;20011;RN 45 - Troncal del Magdalena 2 (Aguachica - San Alberto);TRONCAL;69.00;61.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+53;20710;68001;RN 45A - Troncal Central (San Alberto - Bucaramanga);TRONCAL;98.70;107.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+54;68001;20710;RN 45A - Troncal Central (San Alberto - Bucaramanga);TRONCAL;99.10;108.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+55;20710;68081;RN 45 / RN 66 - TM2 y Ruta del Cacao (San Alberto - Barrancabermeja);TRONCAL;120.90;106.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+56;68081;20710;RN 45 / RN 66 - TM2 y Ruta del Cacao (San Alberto - Barrancabermeja);TRONCAL;121.20;106.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+57;68001;68081;RN 66 - Ruta del Cacao (Bucaramanga - Barrancabermeja via La Lizama);TRONCAL;114.80;105.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+58;68081;68001;RN 66 - Ruta del Cacao (Bucaramanga - Barrancabermeja via La Lizama);TRONCAL;115.30;104.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+59;68081;5579;RN 45 / RN 62 - Troncal del Magdalena 1 (Barrancabermeja - Puerto Berrio);TRONCAL;124.00;111.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+60;5579;68081;RN 45 / RN 62 - Troncal del Magdalena 1 (Barrancabermeja - Puerto Berrio);TRONCAL;124.00;111.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+61;5579;5001;RN 62 - Autopista Rio Magdalena y Vias del Nus (Puerto Berrio - Medellin);TRONCAL;171.10;147.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+62;5001;5579;RN 62 - Autopista Rio Magdalena y Vias del Nus (Puerto Berrio - Medellin);TRONCAL;171.20;156.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+63;5579;15572;RN 45 - Troncal del Magdalena 1 (Puerto Berrio - Puerto Boyaca);TRONCAL;81.10;84.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+64;15572;5579;RN 45 - Troncal del Magdalena 1 (Puerto Berrio - Puerto Boyaca);TRONCAL;87.50;89.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+65;15572;17380;RN 45 - Troncal del Magdalena 1 (Puerto Boyaca - La Dorada);TRONCAL;69.10;62.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+66;17380;15572;RN 45 - Troncal del Magdalena 1 (Puerto Boyaca - La Dorada);TRONCAL;69.40;60.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+67;17380;73349;RN 45 - Corredor Magdalena Medio (La Dorada - Honda);TRONCAL;32.60;27.9;Rome2Rio (dist. 2026-11-22) / Tiempo respaldo TRONCAL 70 km/h (pendiente OSRM);PENDIENTE_VALIDACION;1
+68;73349;17380;RN 45 - Corredor Magdalena Medio (Honda - La Dorada);TRONCAL;32.20;31.0;Rome2Rio (consulta corregida 2026-11-22);ESTIMACION_TECNICA;1
+69;73349;11001;RN 50 - Corredor Honda - Villeta - Bogota;TRONCAL;154.00;206.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+70;11001;73349;RN 50 - Corredor Honda - Villeta - Bogota;TRONCAL;148.00;160.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+71;5001;17380;RN 60 - Autopista Medellin - Bogota (Medellin - La Dorada);TRONCAL;232.00;244.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+72;17380;5001;RN 60 - Autopista Medellin - Bogota (Medellin - La Dorada);TRONCAL;233.80;238.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+73;68001;68679;RN 45A - Troncal Central (Bucaramanga - San Gil);TRONCAL;94.10;92.0;Rome2Rio (consulta corregida 2026-11-22);ESTIMACION_TECNICA;1
+74;68679;68001;RN 45A - Troncal Central (Bucaramanga - San Gil);TRONCAL;94.50;91.0;Rome2Rio (consulta corregida 2026-11-22);ESTIMACION_TECNICA;1
+75;68679;15001;RN 45A / RN 62 - Troncal Central (San Gil - Barbosa - Tunja);TRONCAL;173.00;177.0;Rome2Rio (consulta corregida 2026-11-22);ESTIMACION_TECNICA;1
+76;15001;68679;RN 45A / RN 62 - Troncal Central (San Gil - Barbosa - Tunja);TRONCAL;173.00;188.0;Rome2Rio (consulta corregida 2026-11-22);ESTIMACION_TECNICA;1
+77;68001;54518;RN 66 - Corredor Bucaramanga - Pamplona;TRONCAL;118.20;91.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+78;54518;68001;RN 66 - Corredor Bucaramanga - Pamplona;TRONCAL;116.80;89.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+79;54518;54001;RN 55 - Corredor Pamplona - Cucuta;TRONCAL;73.20;64.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+80;54001;54518;RN 55 - Corredor Pamplona - Cucuta;TRONCAL;73.20;79.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+81;20011;54498;RN 70 - Transversal Aguachica - Rio de Oro - Ocana;TRONCAL;56.10;57.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+82;54498;20011;RN 70 - Transversal Aguachica - Rio de Oro - Ocana;TRONCAL;56.00;57.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+83;54498;54001;RN 70 - Corredor Ocana - Sardinata - Cucuta;TRONCAL;198.90;183.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+84;54001;54498;RN 70 - Corredor Ocana - Sardinata - Cucuta;TRONCAL;198.70;182.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+85;85001;81794;RN 65 - Marginal de la Selva (Yopal - Tame);TRONCAL;186.20;171.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+86;81794;85001;RN 65 - Marginal de la Selva (Yopal - Tame);TRONCAL;185.90;171.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+87;81794;81001;RN 65 / RN 66 - Ruta de los Libertadores (Tame - Arauca);TRONCAL;180.90;165.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+88;81001;81794;RN 65 / RN 66 - Ruta de los Libertadores (Tame - Arauca);TRONCAL;180.60;165.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+89;50001;50313;RN 65 - Malla Vial del Meta (Villavicencio - Granada);TRONCAL;82.50;75.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+90;50313;50001;RN 65 - Malla Vial del Meta (Villavicencio - Granada);TRONCAL;82.40;76.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+91;50313;95001;RN 65 - Corredor Granada - San Jose del Guaviare;SECUNDARIA;203.00;205.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+92;95001;50313;RN 65 - Corredor Granada - San Jose del Guaviare;SECUNDARIA;202.70;205.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+93;5001;27001;RN 60 - Corredor Medellin - Ciudad Bolivar - Quibdo;SECUNDARIA;223.40;265.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+94;27001;5001;RN 60 - Corredor Medellin - Ciudad Bolivar - Quibdo;SECUNDARIA;226.30;272.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+95;66001;27001;RN 50 - Corredor Pereira - Tado - Quibdo;SECUNDARIA;247.50;268.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+96;27001;66001;RN 50 - Corredor Pereira - Tado - Quibdo;SECUNDARIA;248.60;266.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+97;11001;25307;RN 40 - Concesion Via Sumapaz (Bogota - Girardot);TRONCAL;126.30;134.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+98;25307;11001;RN 40 - Concesion Via Sumapaz (Bogota - Girardot);TRONCAL;126.10;131.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+99;25307;73001;RN 40 - APP GICA (Girardot - Espinal - Ibague);TRONCAL;64.60;59.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+100;73001;25307;RN 40 - APP GICA (Girardot - Espinal - Ibague);TRONCAL;64.90;59.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+101;73001;63001;RN 40 - Cruce Cordillera Central / Tunel de La Linea (Ibague - Armenia);TRONCAL;81.60;94.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+102;63001;73001;RN 40 - Cruce Cordillera Central / Tunel de La Linea (Ibague - Armenia);TRONCAL;72.30;79.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+103;63001;66001;RN 29 - Autopistas del Cafe (Armenia - Pereira);TRONCAL;46.00;61.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+104;66001;63001;RN 29 - Autopistas del Cafe (Armenia - Pereira);TRONCAL;46.60;56.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+105;66001;17001;RN 29 - Autopistas del Cafe (Pereira - Manizales);TRONCAL;47.80;50.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+106;17001;66001;RN 29 - Autopistas del Cafe (Pereira - Manizales);TRONCAL;46.80;48.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+107;73349;17001;RN 50 - Corredor Honda - Fresno - Manizales;TRONCAL;137.00;197.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+108;17001;73349;RN 50 - Corredor Honda - Fresno - Manizales;TRONCAL;136.70;197.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+109;73349;73001;RN 43 - Corredor Honda - Mariquita - Ibague;TRONCAL;135.90;119.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+110;73001;73349;RN 43 - Corredor Honda - Mariquita - Ibague;TRONCAL;136.20;120.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+111;5001;5390;RN 25 - Pacifico 1 y 2 (Medellin - La Pintada);TRONCAL;92.30;92.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+112;5390;5001;RN 25 - Pacifico 1 y 2 (Medellin - La Pintada);TRONCAL;93.30;93.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+113;5390;66001;RN 25 - Pacifico 3 (La Pintada - Pereira via Irra);TRONCAL;131.80;117.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+114;66001;5390;RN 25 - Pacifico 3 (La Pintada - Pereira via Irra);TRONCAL;132.70;159.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+115;5390;17001;RN 25 / RN 50 - Pacifico 3 (La Pintada - Manizales via Irra);TRONCAL;111.60;102.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+116;17001;5390;RN 25 / RN 50 - Pacifico 3 (La Pintada - Manizales via Irra);TRONCAL;112.20;127.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+117;66001;76147;RN 25 - Troncal de Occidente (Pereira - Cartago);TRONCAL;29.80;35.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+118;76147;66001;RN 25 - Troncal de Occidente (Pereira - Cartago);TRONCAL;29.80;35.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+119;76147;76111;RN 25 - Troncal de Occidente (Cartago - Guadalajara de Buga);TRONCAL;112.70;103.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+120;76111;76147;RN 25 - Troncal de Occidente (Cartago - Guadalajara de Buga);TRONCAL;113.00;99.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+121;63001;76111;RN 40 / RN 25 - Corredor Armenia - La Paila - Buga;TRONCAL;111.90;119.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+122;76111;63001;RN 40 / RN 25 - Corredor Armenia - La Paila - Buga;TRONCAL;113.00;120.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+123;76111;76001;RN 25 - Malla Vial del Valle (Guadalajara de Buga - Cali);TRONCAL;66.80;67.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+124;76001;76111;RN 25 - Malla Vial del Valle (Guadalajara de Buga - Cali);TRONCAL;67.70;70.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+125;76001;76109;RN 19 / RN 40 - Corredor Cali - Loboguerrero - Buenaventura;TRONCAL;120.40;115.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+126;76109;76001;RN 19 / RN 40 - Corredor Cali - Loboguerrero - Buenaventura;TRONCAL;121.20;117.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+127;76001;19001;RN 25 - Panamericana (Cali - Santander de Quilichao - Popayan);TRONCAL;138.30;150.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+128;19001;76001;RN 25 - Panamericana (Cali - Santander de Quilichao - Popayan);TRONCAL;137.30;153.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+129;19001;52001;RN 25 - Panamericana Sur (Popayan - El Bordo - Mojarras - Pasto);TRONCAL;239.90;317.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+130;52001;19001;RN 25 - Panamericana Sur (Popayan - El Bordo - Mojarras - Pasto);TRONCAL;251.30;300.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+131;52001;52356;RN 25 - Doble Calzada Rumichaca - Pasto (Pasto - Ipiales);TRONCAL;79.80;79.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+132;52356;52001;RN 25 - Doble Calzada Rumichaca - Pasto (Pasto - Ipiales);TRONCAL;79.80;79.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+133;52001;52835;RN 10 - Transversal Tumaco - Pasto;TRONCAL;271.10;260.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+134;52835;52001;RN 10 - Transversal Tumaco - Pasto;TRONCAL;274.40;253.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+135;25307;41001;RN 45 - Troncal del Magdalena Sur (Girardot - Neiva);TRONCAL;175.10;154.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+136;41001;25307;RN 45 - Troncal del Magdalena Sur (Girardot - Neiva);TRONCAL;176.00;153.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+137;41001;18001;RN 45 / RN 20 - Corredor Neiva - Garzon - Altamira - Florencia;TRONCAL;235.60;203.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+138;18001;41001;RN 45 / RN 20 - Corredor Neiva - Garzon - Altamira - Florencia;TRONCAL;236.10;203.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+139;41001;41551;RN 45 - Ruta al Sur (Neiva - Altamira - Pitalito);TRONCAL;186.50;161.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+140;41551;41001;RN 45 - Ruta al Sur (Neiva - Altamira - Pitalito);TRONCAL;187.10;161.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+141;41551;86001;RN 45 - Ruta al Sur (Pitalito - Mocoa);TRONCAL;132.90;118.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+142;86001;41551;RN 45 - Ruta al Sur (Pitalito - Mocoa);TRONCAL;133.50;118.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+143;86001;52001;RN 10 - Corredor Mocoa - Sibundoy - Pasto;SECUNDARIA;145.60;198.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+144;52001;86001;RN 10 - Corredor Mocoa - Sibundoy - Pasto;SECUNDARIA;145.50;199.0;Rome2Rio (consulta 2026-11-22);ESTIMACION_TECNICA;1
+145;20001;20400;RN 49 - Corredor Valle del Cesar Norte (Valledupar - La Jagua de Ibirico);TRONCAL;113.00;114.0;Rome2Rio (consulta corregida 2026-11-22);ESTIMACION_TECNICA;1
+146;20400;20001;RN 49 - Corredor Valle del Cesar Norte (Valledupar - La Jagua de Ibirico);TRONCAL;112.70;103.0;Rome2Rio (consulta corregida 2026-11-22);ESTIMACION_TECNICA;1
+147;20400;20011;RN 49 / RN 45 - Corredor Valle del Cesar Sur (La Jagua de Ibirico - Aguachica);TRONCAL;165.20;145.0;Rome2Rio (consulta corregida 2026-11-22);ESTIMACION_TECNICA;1
+148;20011;20400;RN 49 / RN 45 - Corredor Valle del Cesar Sur (La Jagua de Ibirico - Aguachica);TRONCAL;165.30;145.0;Rome2Rio (consulta corregida 2026-11-22);ESTIMACION_TECNICA;1
