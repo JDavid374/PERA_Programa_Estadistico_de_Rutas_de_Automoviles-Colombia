@@ -9192,12 +9192,16 @@ class GeneradorMapaFolium:
 
         folium_mod.LayerControl(collapsed=False).add_to(mapa)
         mapa.save(str(ruta_html))
-        if len(vinculos_peaje_js) > 0 and Path(ruta_html).exists():
+        if (len(vinculos_peaje_js) > 0 or len(capas_ruta_js) > 0) and Path(ruta_html).exists():
+            pares_capas_js = []
+            for ck_js, fg_js in capas_ruta_js.items():
+                pares_capas_js.append("'" + ck_js + "':" + fg_js)
             js_sync_peajes = (
                 "\n<script>(function(){"
                 "var _m=" + mapa.get_name() + ";"
                 "var _cp=" + capa_peajes.get_name() + ";"
                 "var _v=[" + ",".join(vinculos_peaje_js) + "];"
+                "var _cr={" + ",".join(pares_capas_js) + "};"
                 "var _enSync=false;"
                 "function _sincronizarPeajesPera(){"
                 "if(_enSync){return;}"
@@ -9213,6 +9217,16 @@ class GeneradorMapaFolium:
                 "}"
                 "}finally{_enSync=false;}"
                 "}"
+                "window._peraEnfocarRuta=function(crit){"
+                "var c=String(crit||'').toUpperCase();"
+                "for(var k in _cr){"
+                "if(Object.prototype.hasOwnProperty.call(_cr,k)){"
+                "if(k===c){if(!_m.hasLayer(_cr[k])){_m.addLayer(_cr[k]);}}"
+                "else{if(_m.hasLayer(_cr[k])){_m.removeLayer(_cr[k]);}}"
+                "}"
+                "}"
+                "_sincronizarPeajesPera();"
+                "};"
                 "_m.on('overlayadd',_sincronizarPeajesPera);"
                 "_m.on('overlayremove',_sincronizarPeajesPera);"
                 "_m.on('layeradd',_sincronizarPeajesPera);"
@@ -13893,19 +13907,42 @@ def _construir_clases_ui_pera():
                 fila = fila + 1
 
         def _on_click_fila_comp_3(self, item):
-            """Al hacer clic en una fila de la comparativa, enfoca ese criterio en el mapa."""
+            """Actualiza KPIs, detalle y muestra solo la ruta elegida en el mapa sin reiniciarlo."""
             fila = item.row()
             criterios = ("DISTANCIA", "TIEMPO", "COSTO")
             if 0 <= fila < len(criterios) and self._ultima_comp is not None:
-                self._criterio_enfocado = criterios[fila]
-                if self._viendo_regreso:
-                    self._criterio_enfocado_regreso = self._criterio_enfocado
-                    self._cache_img_mapa_regreso = None
-                else:
-                    self._criterio_enfocado_ida = self._criterio_enfocado
-                    self._cache_img_mapa_ida = None
-                self._mostrar_detalle_ruta_activa(self._ultima_comp.get(self._criterio_enfocado))
-                self._refrescar_solo_mapa()
+                nuevo_crit = criterios[fila]
+                estaba_todas = self.chk_todas_capas_mapa.isChecked()
+                cambio_crit = nuevo_crit != self._criterio_enfocado
+                if cambio_crit or estaba_todas:
+                    self._criterio_enfocado = nuevo_crit
+                    if self._viendo_regreso:
+                        self._criterio_enfocado_regreso = self._criterio_enfocado
+                        self._cache_img_mapa_regreso = None
+                    else:
+                        self._criterio_enfocado_ida = self._criterio_enfocado
+                        self._cache_img_mapa_ida = None
+
+                    if estaba_todas:
+                        self.chk_todas_capas_mapa.blockSignals(True)
+                        self.chk_todas_capas_mapa.setChecked(False)
+                        self.chk_todas_capas_mapa.blockSignals(False)
+
+                    self._mostrar_detalle_ruta_activa(self._ultima_comp.get(self._criterio_enfocado))
+
+                    if self._modo_mapa_offline:
+                        self._refrescar_solo_mapa()
+                    elif self._web_load_ok and hasattr(self, "web_view") and self.web_view is not None:
+                        js_enf = "if(window._peraEnfocarRuta){window._peraEnfocarRuta('" + nuevo_crit + "');}"
+                        self.web_view.page().runJavaScript(js_enf)
+                        self._token_captura_mapa = self._token_captura_mapa + 1
+                        tok_c = self._token_captura_mapa
+                        qt_core.QTimer.singleShot(
+                            200,
+                            lambda t=tok_c: self._guardar_captura_mapa_en_cache(t),
+                        )
+                    else:
+                        self._refrescar_solo_mapa()
 
         def _mostrar_detalle_ruta_activa(self, res_act):
             """Actualiza KPIs del viaje y tablas de tramos/peajes."""
