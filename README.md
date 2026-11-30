@@ -203,7 +203,7 @@ pip install -r requirements.txt
 Desde la raíz del repositorio (`PERA/`):
 
 ```powershell
-g++ -g -std=c++98 -pedantic-errors -Wall -Wextra "Aplicativo_de_C++\DLDD-MAFF-JDLA.cpp" -o "Aplicativo_de_C++\DLDD-MAFF-JDLA.exe" -lwinhttp
+g++ -g -std=c++98 -pedantic-errors -Wall -Wextra -static -static-libgcc -static-libstdc++ "Aplicativo_de_C++\DLDD-MAFF-JDLA.cpp" -o "Aplicativo_de_C++\DLDD-MAFF-JDLA.exe" -lwinhttp
 ```
 
 ### 3. Obtener o compilar el ejecutable portátil `PERA_App\PERA.exe` (opcional)
